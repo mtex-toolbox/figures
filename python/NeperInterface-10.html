@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NeperInterface, figure 10</title>
+<style>html,body{margin:0;height:100%;background:#fff;overflow:hidden}canvas{display:block;width:100%;height:100%;touch-action:none}
+#hint{position:absolute;left:8px;bottom:6px;font:12px sans-serif;color:#888;pointer-events:none}</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head><body><div id="hint">drag to rotate, right drag to pan, wheel to zoom, double click to reset</div>
+<script id="scene" type="application/json">{"items":[{"kind":"mesh","V":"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","T":"eJxNl4d3FUUYRwdCb4JGIQGkilHQ0AWkVwWkBCJoQpcaakILiFKkKSChBkRARUAIHaUXAfN3+d2zN+eQc37n3rc7k7dvZ3bm25yUUoNI/UiObKjDRjqsp8Ok89dYh00izSJNI8112EKHLXXYKvJGpHXkLR3m6rCNDt/U4ds6fCeSH2kbydNhOx2212GHSMfIu5HOOuwU6RbpEumuw/d0+L4OC2zbNdJD72GfDyMfRHrqsJcOe+uwj+dp/7EOP/IY7Qr1Qs8NiAyM9Nf7e30DJNfQN9Iv8okOB+mDbNtX1rXv7m/oKwdHhkaGRIbpcIQOh3v+U8dgiMzX8+0zMjLKfiPlcB2OjnwWmRAZp8MxOvxchxM9NjYyXh/vuI6RHfWO9mFuMv8m63BSyv6Y21/osLUOmWtTI9NSNnenyhY6nJ6yZ4VnZ4o+xfONZF0bWBSZ6e8frcMvIzNSNs/b6LBYL7btDFnXHs6KzI3Mjnytwzk6nKfDhTpcZL+v7FMaKfFzqZytz7ZfqZyvwwWRxZFvIkt0uEyHS73/k2zXVC7WIWtHWWRFZJUOV3tsZWS5Dtfoa2zH9zBXJupwnQ7X6rBcL/faeMaYu0N1OEqH63XIc1qRsvk/RB/i+QrJc8vcZK5u0OHGyNbIt5FtOqzU4SZ9k2O0VTJmmz1eqcMtKVv/2npNebJCh9+lbPy/j+zQd/i/58mFHqPNdh3u0uHOyA+RPZG9OuylQ9az3X6u857et91yved3+7/KHOf9Otyn7/MelUnu3YHIj5HDOjyiw6Oe5/NBHf6kw0M6/FmHVXqV//dYyubnUh2W6/B4yubuYo81l9N1yHpRpB/Tj9m3SJ6IVEdOpuzZrpajdThchyN0eNp+p1K2JpyU9P/Fz9WeP+mxU7JUhwt0eCbyq+PLGM10vNbrcJQOR0bO2mePvsc+Z+VMHRY7zr9FzuvnHbP98qgO9zmGB2x3UJ6L/J6ydX+cDv/Q4Z86vJCy53KMx8bKuuOQZ/VS5GLKnodLcp4O53iez5d1+JcOr9jv4msOt0dqIlcdgxpZrVc7pjXymudpX6KXOGbUAtQn1AHs4+zh13V4I2VznDl/S4c3U1YDsmc19P5yn4/o8LYOK3W4zWN3Urb+3JaVXg+1SisdttThNH2a19Bf3tJhgV7gb7vt9RzWYZUOG+gwR8/x+tgr2Dvu6vBvHf6jw3spq7+o0dbpcKIOqSuoHe+nbF3tJCt0WKgX2q+TrOsLqVEepKwWfVeH43W4UYeDdEhtx/7J3B6nwwk6XOJ5Pk/S4WQd8jy09z7c1eFOHe7SIbU09Td1+AwdztLhKR2e0eFDHTbRYWPv5aOU1e73ZZ6e5/19Enmcsmf+iaxbOzjeRYfddHjOY4/t10VSxz+LPE1Z3fxM9tXhDR3e0yFzhTVyfuS5/tzftkDym6lNlttnjbyhQ55P6k3qz391+EKHvCNRw/IcDdThAB1e0C84ps3kZM8zZzbqcIO+wT79vA8PdMgc433lv8hLHb7S4VodrtNhH6/9lX1eyFw919/FGsmaWaPDa44PY7tfh6t1uMrxe/Kar/K+dpXXdThYh7znUN8z/xrrkD9qK+rbRY7tXI/Nl5t1+DxleyP7Xa1e6/3aK3vrsJdtz9qOd6Qr/u5h8poOT+uQPX677YfpMF+HHXS4y+946XXk6rV6rdeRK4t1yLsHewX76zkddtNhgQ5Zr3l/YB+co/PucFWHNTq8rF+2D21LbMfc51mop8NGOizSIfUS6xw1/zIdsu6xrjx0jJrIzTrcosM7OmTPYC4zb4/rsNxjL/z+V/KEfsJ2rKOsle10+EiHz3TIGsI7IjXnIR3e1CF7ZJVtpupwig7r65D9j/WY9Zn3yc4pe5af6k/97s7ykQ7v65A9incC6v4VOizTIXU4e8VKz92VO3TI/vE/w1bDFw==","C":"eJx9wj1IAlEAAOCwcDpCcOhPEiOyEkMKGyKhIRSKgkrJAukHhEAwaCuyhoSGahCxAymhEAJxcJAUiagEc5GIBqmxxKC669C6Lizr4uDxeO/s4/M4Gz3YkjYC+jfrkayNAlcsLfyfjipkSUOKNuu7K+WGAkj64FrIDbtEsxnJ33ubcEsxjqcSYfxGn/L/cbcMmSKW4UtjrfDC+i2+XJvgfynv8Pv6OqG7uR/pUk3hi6spsFc/Wun7laPSGCnDW406+Ks/Kj65h+S2TXg6HhQ9Ic0hdywKIRMm+WmSeAs4kWxxFs/40nA6egQ61O2Vjiy2wanQOfLNmQGfag7x4Tm5kJ25xOcf8vDs84mQqS4IdeZJ4efAqWjOdMa3GztFh3rkfDoYE50mdvnstBe06gxwg2ZeNBVJwnPSC7BMZJHFGwn4YTfzGW8Urla54I/HL6CvYQH/3bRmG9TCS7Eu5C+THXOH","faceAlpha":1.0,"E":"eJxN1od3TmccB/Brq1VVgtqUaqlde+/YoyitvVXNiD0iRs0gqSJ2kqYSSqygIrHyd3me835yjpzzPZ9vfs/zjnvfe98kSZKkVpL6acAvzepzZkjtkLqsx1khdcyjDfnE7KK99TlLn+e1GjJNfxXyRUgjNuZ0s2acYa0J1+pNOVdvxjn6YMfWnGn614zH+VVIC7bkArNWnO8xLflOf29PGuO+1iFt+Q1HhLQxj7bj/2aH7G3PUfa05zM9O6RDSEd2YrpZZ0621pkv9JchXUK6shu/5WtrPVhhT0/esrc7e/Ans+84yNows54cpJeFfB/yA3uxj1lf9me6Pb35I4+Z9eNJa32YofflcH2nx/TnR317yICQgRzGh2ZD+MaxDHbsNQ5lob1D+VLP9Jz/eS8jOJKjzHaajeY4a2NYYm0Mx+vXQsbaP9Y8+rNZhtnCkAkhEzmJ6bxrbTJ32TOFBdYyzaZynT6NGzznNInnN97bM7hGL0pS9+LbJPWdMVvmcC5zzB6ZzWOefjlJ3YOLHPMCLuRxs5tmi/i3fjXkl5DFXMJlZkv4K0vNlrLY2m8s1Vcy397lLPbcK7iau+1ZxcP2rGSVft2e1dyv73Zu13IdC8zWM8/aBrMad4RsDNnMrSwP2RTyOzfzD2ZZ28ID9jy1Zwu3ssLslFm8L7Ylqetkm/cR/aD/laTujfh9meHzjNdmJgsd+x7u1fexymwfD/Kx2RPn8ACz9IPyp9d+4TM5wiz+Y5bNEmtHJZvxfBzz/qMn9BNykjf0G177FHP1OyGnQ84yhxdCzoSc43mW2XuOubxtdsveHD7SL3rOGi/xsZ7L+HuezynmMj/o8f6O99oVXmW+2TXmW7tu9sCs1OyVc3KT1Xq1Y7gtd/haj9db/G4rYKFepBf5DItZov8r93hfL+ED7+2+xN/jtfxQyp3LMucoXmfxGngmz6WclUnqGov/H8S/HW8cc5VZpWOqsFbp3L6TeL7ff+ZHVuvRTxQJ+4Q=","edgeColor":[0.0,0.0,0.0],"edgeAlpha":0.1}],"out":[-0.8804509063256238,-0.44022545316281186,0.17609018126512477],"up":[0.1574998461916315,0.07874992309581574,0.9843740386976974],"radius":3.0}</script>
+<script type="module">
+import * as THREE from "three";
+import { TrackballControls } from "three/addons/controls/TrackballControls.js";
+THREE.ColorManagement.enabled = false;
+const S = JSON.parse(document.getElementById("scene").textContent);
+async function inflate(b64, Type) {
+  const bytes = Uint8Array.from(atob(b64), c => c.charCodeAt(0));
+  const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream("deflate"));
+  const buf = await new Response(stream).arrayBuffer();
+  return new Type(buf);
+}
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.outputColorSpace = THREE.LinearSRGBColorSpace;
+renderer.setPixelRatio(window.devicePixelRatio);
+document.body.appendChild(renderer.domElement);
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(1, 1, 1);
+for (const it of S.items) {
+  if (it.kind === "mesh") {
+    const V = await inflate(it.V, Float32Array), T = await inflate(it.T, Uint32Array), C = await inflate(it.C, Uint8Array);
+    // a colour per triangle: every triangle its own three vertices
+    const n = T.length / 3, P = new Float32Array(9 * n), K = new Uint8Array(9 * n);
+    for (let t = 0; t < n; t++) for (let j = 0; j < 3; j++) {
+      const v = T[3 * t + j];
+      for (let k = 0; k < 3; k++) { P[9 * t + 3 * j + k] = V[3 * v + k]; K[9 * t + 3 * j + k] = C[3 * t + k]; }
+    }
+    const g = new THREE.BufferGeometry();
+    g.setAttribute("position", new THREE.BufferAttribute(P, 3));
+    g.setAttribute("color", new THREE.BufferAttribute(K, 3, true));
+    const translucent = it.faceAlpha < 1;
+    scene.add(new THREE.Mesh(g, new THREE.MeshBasicMaterial({ vertexColors: true, side: THREE.DoubleSide,
+      transparent: translucent, opacity: it.faceAlpha, depthWrite: !translucent,
+      polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1 })));
+    if (it.E) {
+      const E = await inflate(it.E, Uint32Array), ge = new THREE.BufferGeometry();
+      ge.setAttribute("position", new THREE.BufferAttribute(V, 3));
+      ge.setIndex(new THREE.BufferAttribute(E, 1));
+      scene.add(new THREE.LineSegments(ge, new THREE.LineBasicMaterial({ color: new THREE.Color(...it.edgeColor),
+        transparent: it.edgeAlpha < 1, opacity: it.edgeAlpha, depthWrite: false })));
+    }
+  } else if (it.kind === "lines") {
+    const g = new THREE.BufferGeometry();
+    g.setAttribute("position", new THREE.BufferAttribute(await inflate(it.P, Float32Array), 3));
+    g.setAttribute("color", new THREE.BufferAttribute(await inflate(it.C, Uint8Array), 3, true));
+    scene.add(new THREE.LineSegments(g, new THREE.LineBasicMaterial({ vertexColors: true, transparent: it.alpha < 1, opacity: it.alpha })));
+  } else if (it.kind === "points") {
+    const g = new THREE.BufferGeometry();
+    g.setAttribute("position", new THREE.BufferAttribute(await inflate(it.P, Float32Array), 3));
+    g.setAttribute("color", new THREE.BufferAttribute(await inflate(it.C, Uint8Array), 3, true));
+    scene.add(new THREE.Points(g, new THREE.PointsMaterial({ vertexColors: true, size: 1.5 * it.size * window.devicePixelRatio, sizeAttenuation: false })));
+  } else if (it.kind === "slice" || it.kind === "picture") {
+    const tex = new THREE.DataTexture(await inflate(it.rgba, Uint8Array), it.w, it.h, THREE.RGBAFormat);
+    tex.magFilter = tex.minFilter = THREE.NearestFilter;
+    tex.needsUpdate = true;
+    const c = it.corners, g = new THREE.BufferGeometry();
+    g.setAttribute("position", new THREE.BufferAttribute(new Float32Array([...c[0], ...c[1], ...c[2], ...c[3]]), 3));
+    g.setAttribute("uv", new THREE.BufferAttribute(new Float32Array([0, 0, 1, 0, 0, 1, 1, 1]), 2));
+    g.setIndex([0, 1, 3, 0, 3, 2]);
+    const pic = it.kind === "picture";
+    if (pic) tex.magFilter = tex.minFilter = THREE.LinearFilter;
+    scene.add(new THREE.Mesh(g, new THREE.MeshBasicMaterial({ map: tex, side: THREE.DoubleSide, transparent: pic, alphaTest: pic ? 0.05 : 0 })));
+  }
+}
+const r = S.radius, camera = new THREE.OrthographicCamera(-r, r, r, -r, -100 * r, 100 * r);
+const controls = new TrackballControls(camera, renderer.domElement);
+controls.rotateSpeed = 3;
+function home() {
+  camera.position.set(...S.out.map(x => 4 * r * x));
+  camera.up.set(...S.up);
+  camera.zoom = 1;
+  controls.target.set(0, 0, 0);
+  camera.lookAt(0, 0, 0);
+  camera.updateProjectionMatrix();
+}
+function resize() {
+  const w = window.innerWidth, h = window.innerHeight, a = w / h, s = 1.05 * r;
+  renderer.setSize(w, h, false);
+  Object.assign(camera, a > 1 ? { left: -s * a, right: s * a, top: s, bottom: -s } : { left: -s, right: s, top: s / a, bottom: -s / a });
+  camera.updateProjectionMatrix();
+  controls.handleResize();
+}
+home(); resize();
+window.addEventListener("resize", resize);
+renderer.domElement.addEventListener("dblclick", home);
+renderer.setAnimationLoop(() => { controls.update(); renderer.render(scene, camera); });
+</script></body></html>
